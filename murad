@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Hydro Flask Wide Mouth",
+    "brand": "Hydro Flask",
+    "material": "Stainless Steel",
+    "capacity_oz": 32,
+    "price_usd": 49.95,
+    "features": [
+      "Double-wall vacuum insulation",
+      "TempShield technology",
+      "BPA-free"
+    ],
+    "colors": ["Black", "Stone", "Pacific", "Olive"],
+    "image_url": "/images/hydroflask-wide-mouth.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Yeti Rambler",
+    "brand": "Yeti",
+    "material": "Stainless Steel",
+    "capacity_oz": 26,
+    "price_usd": 39.99,
+    "features": [
+      "Over-the-nose technology",
+      "Duracoat color",
+      "Dishwasher safe"
+    ],
+    "colors": ["Navy", "Seafoam", "Stainless", "Charcoal"],
+    "image_url": "/images/yeti-rambler.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Nalgene Tritan Wide Mouth",
+    "brand": "Nalgene",
+    "material": "Tritan Plastic",
+    "capacity_oz": 48,
+    "price_usd": 14.5,
+    "features": ["Leak-proof", "BPA/BPS-free", "Lightweight", "Made in USA"],
+    "colors": ["Clear", "Blue", "Gray"],
+    "image_url": "/images/nalgene-tritan.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Klean Kanteen Classic",
+    "brand": "Klean Kanteen",
+    "material": "Stainless Steel",
+    "capacity_oz": 27,
+    "price_usd": 25.95,
+    "features": [
+      "Climate Lock double-wall vacuum insulation",
+      "Chip-resistant Klean Coat finish",
+      "Electropolished interior"
+    ],
+    "colors": ["Brushed Stainless", "Shale Black", "Coastal Waters"],
+    "image_url": "/images/klean-kanteen-classic.jpg"
+  },
+  {
+    "id": 5,
+    "name": "CamelBak Eddy+",
+    "brand": "CamelBak",
+    "material": "Tritan Plastic",
+    "capacity_oz": 25,
+    "price_usd": 15.0,
+    "features": [
+      "Bite valve",
+      "Spill-proof",
+      "Dishwasher safe",
+      "BPA, BPS, and BPF-free"
+    ],
+    "colors": ["Charcoal", "Oxford", "Dragonfruit"],
+    "image_url": "/images/camelbak-eddy.jpg"
+  }
+]
